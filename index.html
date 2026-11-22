@@ -361,7 +361,7 @@ a,button,[role=tab],[role=button],label,select,summary,#wave{cursor:url(cur/knob
 
 <script>
 /* defaults = the live site's built-in data; content.json (admin) overrides it */
-const DEF = {"e": {"id": "room01", "status": "active", "room": "ROOM 01", "name": "JEYA", "initial": "J", "canRecord": false, "canMaster": true, "look": {"desk": "walnut"}, "role": {"ko": "믹싱 · 마스터링 · 레코딩 엔지니어", "ja": "ミキシング・マスタリング・レコーディングエンジニア", "en": "Mixing, mastering & recording engineer"}, "bio": {"ko": "보컬의 질감과 저역의 균형을 가장 먼저 듣습니다. 곡이 원래 가진 감정을 해치지 않으면서, 스트리밍과 라이브 어디서든 같은 인상으로 들리도록 다듬는 것이 목표입니다.", "ja": "まずボーカルの質感と低域のバランスを聴きます。曲が本来持つ感情を損なわず、ストリーミングでもライブでも同じ印象で届くように仕上げることを目指しています。", "en": "I listen for vocal texture and low-end balance first. The goal is to keep the feeling the song already has, and make it land the same way on streaming services and on stage."}, "genres": {"ko": ["R&B · 소울", "힙합", "인디 · 밴드"], "ja": ["R&B・ソウル", "ヒップホップ", "インディー・バンド"], "en": ["R&B / Soul", "Hip-hop", "Indie / Band"]}, "session": {"ko": "온라인 · 오프라인 세션 모두 가능", "ja": "オンライン・オフライン両方対応", "en": "Online and in-studio sessions"}, "rates": [{"k": "rec", "price": null, "unit": null, "inc": {"ko": "일정 · 편성을 듣고 협의 후 결정", "ja": "日程・編成を伺ってからご相談で決定", "en": "Quoted once we talk through the session"}}, {"k": "mix", "price": 300000, "unit": "song", "inc": {"ko": "트랙 수 제한 없음 · 수정 횟수 제한 없음", "ja": "トラック数無制限・修正回数無制限", "en": "Unlimited tracks · unlimited revisions"}, "alt": {"ko": "풀 페이먼트 30만원 · 또는 로열티(저작인접권)로 대체 가능", "ja": "一括払い30万ウォン、またはロイヤリティ(著作隣接権)で代替可能", "en": "$300 paid in full, or swap the fee for a royalty share (neighbouring rights)"}, "usd": 300}, {"k": "master", "price": 80000, "unit": "song", "needs": "canMaster", "inc": {"ko": "스트리밍 기준 라우드니스 · 앨범 톤 통일", "ja": "ストリーミング基準ラウドネス・アルバムのトーン統一", "en": "Streaming-ready loudness · album consistency"}, "usd": 80}, {"k": "mixmaster", "price": 350000, "unit": "song", "needs": "canMaster", "inc": {"ko": "믹싱 + 마스터링 한 번에 · 3만원 절약", "ja": "ミックス+マスタリングをまとめて・3万ウォンお得", "en": "Mix and master together · save $30"}, "usd": 350}], "tracks": [{"title": {"ko": "Korean Hip Hop", "ja": "Korean Hip Hop", "en": "Korean Hip Hop"}, "before": "audio/ba5_before.mp3", "after": "audio/ba5_after.mp3"}, {"title": {"ko": "HIPHOP R&B", "ja": "HIPHOP R&B", "en": "HIPHOP R&B"}, "before": "audio/ba1_before.mp3", "after": "audio/ba1_after.mp3"}, {"title": {"ko": "Live Session", "ja": "Live Session", "en": "Live Session"}, "before": "audio/ba2_before.mp3", "after": "audio/ba2_after.mp3"}, {"title": {"ko": "Band", "ja": "Band", "en": "Band"}, "before": "audio/ba3_before.mp3", "after": "audio/ba3_after.mp3"}, {"title": {"ko": "Korea Indie", "ja": "Korea Indie", "en": "Korea Indie"}, "before": "audio/ba4_before.mp3", "after": "audio/ba4_after2.mp3"}], "discography": [{"year": 2026, "artist": "Sample Artist", "title": "Night Drive", "role": "Mix · Master"}, {"year": 2026, "artist": "Sample Artist", "title": "Paper Moon (EP)", "role": "Rec · Mix"}, {"year": 2025, "artist": "Sample Band", "title": "Static", "role": "Mix"}, {"year": 2025, "artist": "Sample Artist", "title": "Afterglow", "role": "Master"}, {"year": 2024, "artist": "Sample Crew", "title": "Basement Tapes", "role": "Rec · Mix · Master"}, {"year": 2024, "artist": "Sample Artist", "title": "Blue Hour", "role": "Mix"}], "gear": [["Monitors", "JBL 705P"], ["Headphones", "Audeze MM500"], ["DAC", "RME ADI-2 DAC"], ["Controller", "Avid Artist Fader"], ["DAW", "Pro Tools"]]}, "I18N": {"ko": {"book": "예약하기", "skip": "건너뛰기", "hallHint": "<b>엔지니어를 선택하세요<\/b>", "enter": "들어가기", "vacant": "VACANT", "hiring": "오픈 예정", "hiringNote": "오픈\n예정", "hiringText": "곧 새 엔지니어가 합류할 방이에요. 오픈하면 이곳에서 바로 작업을 들어보고 예약할 수 있어요.", "copy": "복사", "copied": "복사됨", "close": "닫기", "back": "← 나가기", "pickLbl": "엔지니어 선택", "dogLbl": "스튜디오 매니저", "deskLbl": "믹싱 예약하기", "roomHint": "<b>둘러보세요<\/b> 드래그해서 둘러보고, 아래 버튼이나 반짝이는 곳을 눌러보세요", "qRates": "가격", "qBA": "Before & After", "readBook": "이 가격으로 예약하기", "putDown": "내려놓기", "hpOn": "헤드폰 착용 중", "vacantHint": "<b>오픈 예정<\/b> 곧 새 엔지니어가 합류할 방이에요", "tAbout": "프로필", "tBA": "Before & After", "tRates": "가격", "tDisco": "디스코그래피", "tRec": "레코딩 부스", "sample": "예시 콘텐츠 · 교체 예정", "genres": "주력 장르", "sessionLbl": "세션", "before": "BEFORE", "after": "AFTER", "baNote": "재생 중에 BEFORE / AFTER를 눌러 믹싱 전후를 바로 비교해 보세요. 같은 구간이 끊김 없이 이어져요.", "rService": "항목", "rPrice": "가격", "song": "곡당", "hour": "시간당", "mix": "믹싱", "master": "마스터링", "mixmaster": "믹싱 + 마스터링", "rec": "레코딩", "ratesNote": "믹싱 비용은 로열티(저작인접권) 배분으로 대체할 수 있어요.\n자세한 조건은 문의 주세요.", "consult": "협의", "lockedMsg": "<b>현재 외출 중입니다<\/b>", "recIntro": "컨트롤 룸과 유리창으로 연결된 부스에서 보컬과 어쿠스틱 악기를 녹음합니다. 녹음 후 같은 엔지니어가 믹싱까지 이어서 작업해요.", "recGear": "장비", "recFlow": "진행 순서", "flow": ["예약 신청서 작성", "레퍼런스 확인 및 일정 확정", "녹음 세션", "보컬 편집 후 믹싱으로 연결"], "bookThis": "이 엔지니어에게 예약", "footNote": "신청서 작성 2분", "tagBooth": "레코딩 부스", "tagSpk": "Before & After", "tagConsole": "가격", "tagFrames": "디스코그래피", "tagPortrait": "프로필", "formTitle": "Session Request", "fEngineer": "담당 엔지니어", "fName": "성함 · 회사명", "fEmail": "이메일", "fPhone": "연락처", "fSpotify": "레퍼런스 곡 (스포티파이 링크)", "spotifyHint": "스포티파이에서 곡 옆 ··· → 공유 → 곡 링크 복사 후 붙여넣기", "spotifyOk": "✓ 스포티파이 링크 확인", "fFile": "레퍼런스 음원 첨부", "pick": "파일 선택", "fileHint": "WAV · MP3 · AIFF · FLAC, 1곡", "req": "필수", "submit": "신청서 제출", "stamp": "작성 완료", "anyEng": "상관없음 (스튜디오 배정)", "eName": "성함 또는 회사명을 적어주세요.", "eEmail": "답장을 받을 이메일 주소를 적어주세요.", "ePhone": "연락 가능한 번호를 적어주세요.", "eSpotify": "open.spotify.com으로 시작하는 곡 · 앨범 · 플레이리스트 링크를 넣어주세요.", "doneNote": "신청서가 접수됐어요. 적어 주신 이메일로 곧 답장 드릴게요.", "fLink": "참고 음원 링크", "linkHint": "구글 드라이브 · 드롭박스 · 유튜브 등 들어볼 수 있는 링크 (선택)", "eLink": "링크 주소를 확인해 주세요 (https://로 시작해요).", "sending": "보내는 중…", "sendFail": "보내지 못했어요. 잠시 뒤 다시 눌러 주세요."}, "ja": {"book": "予約する", "skip": "スキップ", "hallHint": "<b>エンジニアを選んでください<\/b>", "enter": "入る", "vacant": "VACANT", "hiring": "近日オープン", "hiringNote": "近日\nオープン", "hiringText": "新しいエンジニアが近日加わる予定の部屋です。オープン後はここで作品を聴いて予約できます。", "copy": "コピー", "copied": "コピーしました", "close": "閉じる", "back": "← 退出", "pickLbl": "エンジニアを選ぶ", "dogLbl": "スタジオマネージャー", "deskLbl": "ミックスを予約", "roomHint": "<b>見回してみてください<\/b> ドラッグで見回し、下のボタンや光る点をタップ", "qRates": "料金", "qBA": "Before & After", "readBook": "この料金で予約する", "putDown": "テーブルに戻す", "hpOn": "ヘッドホン装着中", "vacantHint": "<b>近日オープン<\/b> 新しいエンジニアが加わる予定の部屋です", "tAbout": "プロフィール", "tBA": "Before & After", "tRates": "料金", "tDisco": "ディスコグラフィー", "tRec": "レコーディングブース", "sample": "サンプル内容 · 差し替え予定", "genres": "得意ジャンル", "sessionLbl": "セッション", "before": "BEFORE", "after": "AFTER", "baNote": "再生中に BEFORE / AFTER を押すと、ミックス前後をすぐに比べられます。同じ箇所がそのまま切り替わります。", "rService": "項目", "rPrice": "料金", "song": "1曲", "hour": "1時間", "mix": "ミキシング", "master": "マスタリング", "mixmaster": "ミックス + マスタリング", "rec": "レコーディング", "ratesNote": "ミキシング費用はロイヤリティ(著作隣接権)の分配で代替できます。\n詳しくはお問い合わせください。", "consult": "要相談", "lockedMsg": "<b>ただいま外出中<\/b>", "recIntro": "コントロールルームとガラス窓でつながったブースで、ボーカルやアコースティック楽器を録音します。録音後は同じエンジニアがミックスまで担当します。", "recGear": "機材", "recFlow": "進行の流れ", "flow": ["予約申込書の記入", "リファレンス確認・日程確定", "レコーディング", "ボーカル編集後ミックスへ"], "bookThis": "このエンジニアに予約", "footNote": "申込書の記入は約2分", "tagBooth": "ブース", "tagSpk": "Before & After", "tagConsole": "料金", "tagFrames": "ディスコグラフィー", "tagPortrait": "プロフィール", "formTitle": "Session Request", "fEngineer": "担当エンジニア", "fName": "お名前 · 会社名", "fEmail": "メールアドレス", "fPhone": "電話番号", "fSpotify": "リファレンス曲（Spotifyリンク）", "spotifyHint": "Spotifyで曲の ··· → 共有 → 曲のリンクをコピーして貼り付け", "spotifyOk": "✓ Spotifyリンクを確認", "fFile": "リファレンス音源を添付", "pick": "ファイルを選択", "fileHint": "WAV · MP3 · AIFF · FLAC、1曲", "req": "必須", "submit": "申込書を提出", "stamp": "記入完了", "anyEng": "指定なし（スタジオで割り当て）", "eName": "お名前または会社名を入力してください。", "eEmail": "返信先のメールアドレスを入力してください。", "ePhone": "連絡可能な電話番号を入力してください。", "eSpotify": "open.spotify.com から始まる曲・アルバム・プレイリストのリンクを入力してください。", "doneNote": "申込書を受け付けました。ご記入のメールアドレスにまもなくご返信します。", "fLink": "リファレンス音源のリンク", "linkHint": "Googleドライブ・Dropbox・YouTubeなど、聴けるリンク（任意）", "eLink": "リンクを確認してください（https://で始まります）。", "sending": "送信中…", "sendFail": "送信できませんでした。少し時間をおいてもう一度お試しください。"}, "en": {"book": "Book a session", "skip": "Skip", "hallHint": "<b>Pick an engineer<\/b>", "enter": "Enter", "vacant": "VACANT", "hiring": "Opening soon", "hiringNote": "Opening\nsoon", "hiringText": "A new engineer will join this room soon. Once it opens you can listen to their work and book here.", "copy": "Copy", "copied": "Copied", "close": "Close", "back": "← Exit", "pickLbl": "Engineers", "dogLbl": "Studio manager", "deskLbl": "Book a mix", "roomHint": "<b>Look around<\/b> drag to look, tap the buttons below or the glowing dots", "qRates": "Rates", "qBA": "Before & After", "readBook": "Book at these rates", "putDown": "Put it down", "hpOn": "Headphones on", "vacantHint": "<b>Opening soon<\/b> a new engineer will join this room", "tAbout": "Profile", "tBA": "Before & After", "tRates": "Rates", "tDisco": "Discography", "tRec": "Recording booth", "sample": "Sample content · to be replaced", "genres": "Main genres", "sessionLbl": "Sessions", "before": "BEFORE", "after": "AFTER", "baNote": "While a track plays, switch BEFORE / AFTER to hear the mix change instantly — it stays on the same bar.", "rService": "Service", "rPrice": "Price", "song": "per song", "hour": "per hour", "mix": "Mixing", "master": "Mastering", "mixmaster": "Mix + master", "rec": "Recording", "ratesNote": "The mixing fee can be swapped for a royalty share (neighbouring rights).\nAsk us for the details.", "consult": "On request", "lockedMsg": "<b>Out right now<\/b>", "recIntro": "Vocals and acoustic instruments are recorded in a booth that looks into the control room through glass. The same engineer then carries the session through to the mix.", "recGear": "Gear", "recFlow": "How it works", "flow": ["Fill in the session request", "Reference check and date confirmed", "Recording session", "Vocal editing, then on to the mix"], "bookThis": "Book this engineer", "footNote": "Takes about 2 minutes", "tagBooth": "Booth", "tagSpk": "Before & After", "tagConsole": "Rates", "tagFrames": "Discography", "tagPortrait": "Profile", "formTitle": "Session Request", "fEngineer": "Engineer", "fName": "Name · Company", "fEmail": "Email", "fPhone": "Phone", "fSpotify": "Reference track (Spotify link)", "spotifyHint": "In Spotify: ··· next to the song → Share → Copy Song Link, then paste", "spotifyOk": "✓ Spotify link recognized", "fFile": "Attach reference audio", "pick": "Choose file", "fileHint": "WAV · MP3 · AIFF · FLAC, one song", "req": "Required", "submit": "Submit request", "stamp": "Filled in", "anyEng": "No preference (studio assigns)", "eName": "Write your name or company.", "eEmail": "Write the email address we should reply to.", "ePhone": "Write a phone number we can reach you on.", "eSpotify": "Paste a track, album or playlist link that starts with open.spotify.com.", "doneNote": "Your request is in. We'll reply to the email you gave us soon.", "fLink": "Reference audio link", "linkHint": "Google Drive, Dropbox, YouTube… any link we can listen to (optional)", "eLink": "Check the link (it should start with https://).", "sending": "Sending…", "sendFail": "We couldn't send it. Please try again in a moment."}}};
+const DEF = {"e": {"id": "room01", "status": "active", "room": "ROOM 01", "name": "JEYA", "initial": "J", "canRecord": false, "canMaster": true, "look": {"desk": "walnut"}, "role": {"ko": "믹싱 · 마스터링 · 레코딩 엔지니어", "ja": "ミキシング・マスタリング・レコーディングエンジニア", "en": "Mixing, mastering & recording engineer"}, "bio": {"ko": "보컬의 질감과 저역의 균형을 가장 먼저 듣습니다. 곡이 원래 가진 감정을 해치지 않으면서, 스트리밍과 라이브 어디서든 같은 인상으로 들리도록 다듬는 것이 목표입니다.", "ja": "まずボーカルの質感と低域のバランスを聴きます。曲が本来持つ感情を損なわず、ストリーミングでもライブでも同じ印象で届くように仕上げることを目指しています。", "en": "I listen for vocal texture and low-end balance first. The goal is to keep the feeling the song already has, and make it land the same way on streaming services and on stage."}, "genres": {"ko": ["R&B · 소울", "힙합", "인디 · 밴드"], "ja": ["R&B・ソウル", "ヒップホップ", "インディー・バンド"], "en": ["R&B / Soul", "Hip-hop", "Indie / Band"]}, "session": {"ko": "온라인 · 오프라인 세션 모두 가능", "ja": "オンライン・オフライン両方対応", "en": "Online and in-studio sessions"}, "rates": [{"k": "rec", "price": null, "unit": null, "inc": {"ko": "일정 · 편성을 듣고 협의 후 결정", "ja": "日程・編成を伺ってからご相談で決定", "en": "Quoted once we talk through the session"}}, {"k": "mix", "price": 300000, "unit": "song", "inc": {"ko": "트랙 수 제한 없음 · 수정 횟수 제한 없음", "ja": "トラック数無制限・修正回数無制限", "en": "Unlimited tracks · unlimited revisions"}, "alt": {"ko": "풀 페이먼트 30만원 · 또는 로열티(저작인접권)로 대체 가능", "ja": "一括払い30万ウォン、またはロイヤリティ(著作隣接権)で代替可能", "en": "$300 paid in full, or swap the fee for a royalty share (neighbouring rights)"}, "usd": 300}, {"k": "master", "price": 80000, "unit": "song", "needs": "canMaster", "inc": {"ko": "스트리밍 기준 라우드니스 · 앨범 톤 통일", "ja": "ストリーミング基準ラウドネス・アルバムのトーン統一", "en": "Streaming-ready loudness · album consistency"}, "usd": 80}, {"k": "mixmaster", "price": 350000, "unit": "song", "needs": "canMaster", "inc": {"ko": "믹싱 + 마스터링 한 번에 · 3만원 절약", "ja": "ミックス+マスタリングをまとめて・3万ウォンお得", "en": "Mix and master together · save $30"}, "usd": 350}], "tracks": [{"title": {"ko": "Korea Hiphop", "ja": "Korea Hiphop", "en": "Korea Hiphop"}, "before": "audio/ba5_before.mp3", "after": "audio/ba5_after.mp3"}, {"title": {"ko": "HIPHOP R&B", "ja": "HIPHOP R&B", "en": "HIPHOP R&B"}, "before": "audio/ba1_before.mp3", "after": "audio/ba1_after.mp3"}, {"title": {"ko": "Live Session", "ja": "Live Session", "en": "Live Session"}, "before": "audio/ba2_before.mp3", "after": "audio/ba2_after.mp3"}, {"title": {"ko": "Band", "ja": "Band", "en": "Band"}, "before": "audio/ba3_before.mp3", "after": "audio/ba3_after.mp3"}, {"title": {"ko": "Korea Indie", "ja": "Korea Indie", "en": "Korea Indie"}, "before": "audio/ba4_before.mp3", "after": "audio/ba4_after2.mp3"}], "discography": [{"year": 2026, "artist": "Sample Artist", "title": "Night Drive", "role": "Mix · Master"}, {"year": 2026, "artist": "Sample Artist", "title": "Paper Moon (EP)", "role": "Rec · Mix"}, {"year": 2025, "artist": "Sample Band", "title": "Static", "role": "Mix"}, {"year": 2025, "artist": "Sample Artist", "title": "Afterglow", "role": "Master"}, {"year": 2024, "artist": "Sample Crew", "title": "Basement Tapes", "role": "Rec · Mix · Master"}, {"year": 2024, "artist": "Sample Artist", "title": "Blue Hour", "role": "Mix"}], "gear": [["Monitors", "JBL 705P"], ["Headphones", "Audeze MM500"], ["DAC", "RME ADI-2 DAC"], ["Controller", "Avid Artist Fader"], ["DAW", "Pro Tools"]]}, "I18N": {"ko": {"book": "예약하기", "skip": "건너뛰기", "hallHint": "<b>엔지니어를 선택하세요<\/b>", "enter": "들어가기", "vacant": "VACANT", "hiring": "오픈 예정", "hiringNote": "오픈\n예정", "hiringText": "곧 새 엔지니어가 합류할 방이에요. 오픈하면 이곳에서 바로 작업을 들어보고 예약할 수 있어요.", "copy": "복사", "copied": "복사됨", "close": "닫기", "back": "← 나가기", "pickLbl": "엔지니어 선택", "dogLbl": "스튜디오 매니저", "deskLbl": "믹싱 예약하기", "roomHint": "<b>둘러보세요<\/b> 드래그해서 둘러보고, 아래 버튼이나 반짝이는 곳을 눌러보세요", "qRates": "가격", "qBA": "Before & After", "readBook": "이 가격으로 예약하기", "putDown": "내려놓기", "hpOn": "헤드폰 착용 중", "vacantHint": "<b>오픈 예정<\/b> 곧 새 엔지니어가 합류할 방이에요", "tAbout": "프로필", "tBA": "Before & After", "tRates": "가격", "tDisco": "디스코그래피", "tRec": "레코딩 부스", "sample": "예시 콘텐츠 · 교체 예정", "genres": "주력 장르", "sessionLbl": "세션", "before": "BEFORE", "after": "AFTER", "baNote": "재생 중에 BEFORE / AFTER를 눌러 믹싱 전후를 바로 비교해 보세요. 같은 구간이 끊김 없이 이어져요.", "rService": "항목", "rPrice": "가격", "song": "곡당", "hour": "시간당", "mix": "믹싱", "master": "마스터링", "mixmaster": "믹싱 + 마스터링", "rec": "레코딩", "ratesNote": "믹싱 비용은 로열티(저작인접권) 배분으로 대체할 수 있어요.\n자세한 조건은 문의 주세요.", "consult": "협의", "lockedMsg": "<b>현재 외출 중입니다<\/b>", "recIntro": "컨트롤 룸과 유리창으로 연결된 부스에서 보컬과 어쿠스틱 악기를 녹음합니다. 녹음 후 같은 엔지니어가 믹싱까지 이어서 작업해요.", "recGear": "장비", "recFlow": "진행 순서", "flow": ["예약 신청서 작성", "레퍼런스 확인 및 일정 확정", "녹음 세션", "보컬 편집 후 믹싱으로 연결"], "bookThis": "이 엔지니어에게 예약", "footNote": "신청서 작성 2분", "tagBooth": "레코딩 부스", "tagSpk": "Before & After", "tagConsole": "가격", "tagFrames": "디스코그래피", "tagPortrait": "프로필", "formTitle": "Session Request", "fEngineer": "담당 엔지니어", "fName": "성함 · 회사명", "fEmail": "이메일", "fPhone": "연락처", "fSpotify": "레퍼런스 곡 (스포티파이 링크)", "spotifyHint": "스포티파이에서 곡 옆 ··· → 공유 → 곡 링크 복사 후 붙여넣기", "spotifyOk": "✓ 스포티파이 링크 확인", "fFile": "레퍼런스 음원 첨부", "pick": "파일 선택", "fileHint": "WAV · MP3 · AIFF · FLAC, 1곡", "req": "필수", "submit": "신청서 제출", "stamp": "작성 완료", "anyEng": "상관없음 (스튜디오 배정)", "eName": "성함 또는 회사명을 적어주세요.", "eEmail": "답장을 받을 이메일 주소를 적어주세요.", "ePhone": "연락 가능한 번호를 적어주세요.", "eSpotify": "open.spotify.com으로 시작하는 곡 · 앨범 · 플레이리스트 링크를 넣어주세요.", "doneNote": "신청서가 접수됐어요. 적어 주신 이메일로 곧 답장 드릴게요.", "fLink": "참고 음원 링크", "linkHint": "구글 드라이브 · 드롭박스 · 유튜브 등 들어볼 수 있는 링크 (선택)", "eLink": "링크 주소를 확인해 주세요 (https://로 시작해요).", "sending": "보내는 중…", "sendFail": "보내지 못했어요. 잠시 뒤 다시 눌러 주세요."}, "ja": {"book": "予約する", "skip": "スキップ", "hallHint": "<b>エンジニアを選んでください<\/b>", "enter": "入る", "vacant": "VACANT", "hiring": "近日オープン", "hiringNote": "近日\nオープン", "hiringText": "新しいエンジニアが近日加わる予定の部屋です。オープン後はここで作品を聴いて予約できます。", "copy": "コピー", "copied": "コピーしました", "close": "閉じる", "back": "← 退出", "pickLbl": "エンジニアを選ぶ", "dogLbl": "スタジオマネージャー", "deskLbl": "ミックスを予約", "roomHint": "<b>見回してみてください<\/b> ドラッグで見回し、下のボタンや光る点をタップ", "qRates": "料金", "qBA": "Before & After", "readBook": "この料金で予約する", "putDown": "テーブルに戻す", "hpOn": "ヘッドホン装着中", "vacantHint": "<b>近日オープン<\/b> 新しいエンジニアが加わる予定の部屋です", "tAbout": "プロフィール", "tBA": "Before & After", "tRates": "料金", "tDisco": "ディスコグラフィー", "tRec": "レコーディングブース", "sample": "サンプル内容 · 差し替え予定", "genres": "得意ジャンル", "sessionLbl": "セッション", "before": "BEFORE", "after": "AFTER", "baNote": "再生中に BEFORE / AFTER を押すと、ミックス前後をすぐに比べられます。同じ箇所がそのまま切り替わります。", "rService": "項目", "rPrice": "料金", "song": "1曲", "hour": "1時間", "mix": "ミキシング", "master": "マスタリング", "mixmaster": "ミックス + マスタリング", "rec": "レコーディング", "ratesNote": "ミキシング費用はロイヤリティ(著作隣接権)の分配で代替できます。\n詳しくはお問い合わせください。", "consult": "要相談", "lockedMsg": "<b>ただいま外出中<\/b>", "recIntro": "コントロールルームとガラス窓でつながったブースで、ボーカルやアコースティック楽器を録音します。録音後は同じエンジニアがミックスまで担当します。", "recGear": "機材", "recFlow": "進行の流れ", "flow": ["予約申込書の記入", "リファレンス確認・日程確定", "レコーディング", "ボーカル編集後ミックスへ"], "bookThis": "このエンジニアに予約", "footNote": "申込書の記入は約2分", "tagBooth": "ブース", "tagSpk": "Before & After", "tagConsole": "料金", "tagFrames": "ディスコグラフィー", "tagPortrait": "プロフィール", "formTitle": "Session Request", "fEngineer": "担当エンジニア", "fName": "お名前 · 会社名", "fEmail": "メールアドレス", "fPhone": "電話番号", "fSpotify": "リファレンス曲（Spotifyリンク）", "spotifyHint": "Spotifyで曲の ··· → 共有 → 曲のリンクをコピーして貼り付け", "spotifyOk": "✓ Spotifyリンクを確認", "fFile": "リファレンス音源を添付", "pick": "ファイルを選択", "fileHint": "WAV · MP3 · AIFF · FLAC、1曲", "req": "必須", "submit": "申込書を提出", "stamp": "記入完了", "anyEng": "指定なし（スタジオで割り当て）", "eName": "お名前または会社名を入力してください。", "eEmail": "返信先のメールアドレスを入力してください。", "ePhone": "連絡可能な電話番号を入力してください。", "eSpotify": "open.spotify.com から始まる曲・アルバム・プレイリストのリンクを入力してください。", "doneNote": "申込書を受け付けました。ご記入のメールアドレスにまもなくご返信します。", "fLink": "リファレンス音源のリンク", "linkHint": "Googleドライブ・Dropbox・YouTubeなど、聴けるリンク（任意）", "eLink": "リンクを確認してください（https://で始まります）。", "sending": "送信中…", "sendFail": "送信できませんでした。少し時間をおいてもう一度お試しください。"}, "en": {"book": "Book a session", "skip": "Skip", "hallHint": "<b>Pick an engineer<\/b>", "enter": "Enter", "vacant": "VACANT", "hiring": "Opening soon", "hiringNote": "Opening\nsoon", "hiringText": "A new engineer will join this room soon. Once it opens you can listen to their work and book here.", "copy": "Copy", "copied": "Copied", "close": "Close", "back": "← Exit", "pickLbl": "Engineers", "dogLbl": "Studio manager", "deskLbl": "Book a mix", "roomHint": "<b>Look around<\/b> drag to look, tap the buttons below or the glowing dots", "qRates": "Rates", "qBA": "Before & After", "readBook": "Book at these rates", "putDown": "Put it down", "hpOn": "Headphones on", "vacantHint": "<b>Opening soon<\/b> a new engineer will join this room", "tAbout": "Profile", "tBA": "Before & After", "tRates": "Rates", "tDisco": "Discography", "tRec": "Recording booth", "sample": "Sample content · to be replaced", "genres": "Main genres", "sessionLbl": "Sessions", "before": "BEFORE", "after": "AFTER", "baNote": "While a track plays, switch BEFORE / AFTER to hear the mix change instantly — it stays on the same bar.", "rService": "Service", "rPrice": "Price", "song": "per song", "hour": "per hour", "mix": "Mixing", "master": "Mastering", "mixmaster": "Mix + master", "rec": "Recording", "ratesNote": "The mixing fee can be swapped for a royalty share (neighbouring rights).\nAsk us for the details.", "consult": "On request", "lockedMsg": "<b>Out right now<\/b>", "recIntro": "Vocals and acoustic instruments are recorded in a booth that looks into the control room through glass. The same engineer then carries the session through to the mix.", "recGear": "Gear", "recFlow": "How it works", "flow": ["Fill in the session request", "Reference check and date confirmed", "Recording session", "Vocal editing, then on to the mix"], "bookThis": "Book this engineer", "footNote": "Takes about 2 minutes", "tagBooth": "Booth", "tagSpk": "Before & After", "tagConsole": "Rates", "tagFrames": "Discography", "tagPortrait": "Profile", "formTitle": "Session Request", "fEngineer": "Engineer", "fName": "Name · Company", "fEmail": "Email", "fPhone": "Phone", "fSpotify": "Reference track (Spotify link)", "spotifyHint": "In Spotify: ··· next to the song → Share → Copy Song Link, then paste", "spotifyOk": "✓ Spotify link recognized", "fFile": "Attach reference audio", "pick": "Choose file", "fileHint": "WAV · MP3 · AIFF · FLAC, one song", "req": "Required", "submit": "Submit request", "stamp": "Filled in", "anyEng": "No preference (studio assigns)", "eName": "Write your name or company.", "eEmail": "Write the email address we should reply to.", "ePhone": "Write a phone number we can reach you on.", "eSpotify": "Paste a track, album or playlist link that starts with open.spotify.com.", "doneNote": "Your request is in. We'll reply to the email you gave us soon.", "fLink": "Reference audio link", "linkHint": "Google Drive, Dropbox, YouTube… any link we can listen to (optional)", "eLink": "Check the link (it should start with https://).", "sending": "Sending…", "sendFail": "We couldn't send it. Please try again in a moment."}}};
 (() => {
 const $ = id => document.getElementById(id);
 const TX = {
@@ -467,7 +467,7 @@ function RibbonCore() {
   const hash = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
   const noise = u => { const i = Math.floor(u), f = u - i, w = f * f * (3 - 2 * f); return hash(i) * (1 - w) + hash(i + 1) * w; };
   //            albedo            gloss shininess
-  const MAT = { A: [.42, .2, .095, .42, 95], B: [.34, .17, .09, .32, 60], LEAD: [.5, .45, .33, .2, 18], SPL: [.62, .64, .68, .4, 30] };
+  const MAT = { A: [.46, .19, .08, .95, 38], B: [.2, .14, .11, .7, 50], LEAD: [.5, .45, .33, .2, 18], SPL: [.62, .64, .68, .4, 30] };
   let n = 0, W = 7, X, Y, TX, TY, R0, WS, OX, OY, order, O = {};
   let cx, cy, ax, ay, rh, mm;
   function build(pts, width, opts) {
@@ -510,7 +510,7 @@ function RibbonCore() {
     // at rest a tape never lies dead straight: a slow, shallow wander. Pulling it taut straightens it, letting go lets it fall back
     const dl = O.wander === 0 ? 0 : fl * Math.min(1, sp / 140) * (2.0 * noise(sp / 95 + 7.3) + .9 * noise(sp / 41 + 2.1)) * (1 - .85 * te);
     const cc = te * (1 - .6 * r), ox = (OX[i] + (OX[j] - OX[i]) * f) * cc, oy = (OY[i] + (OY[j] - OY[i]) * f) * cc;
-    const rho = r0 + fl * ((.17 * noise(u / 64) + .07 * noise(u / 21 + 40)) * (1 - .5 * Math.max(0, te)) + (.3 + .45 * Math.max(0, tens)) * Math.exp(-md / 12) * (slide < 40 ? 1 : 0));
+    const rho = r0 + fl * ((.5 * noise(u / 130) + .12 * noise(u / 37 + 40)) * (1 - .5 * Math.max(0, te)) + (.3 + .45 * Math.max(0, tens)) * Math.exp(-md / 12) * (slide < 40 ? 1 : 0));
     const nx = -ty, ny = tx, cr = Math.cos(rho), sr = Math.sin(rho);
     cx[k] = x + nx * dl + ox; cy[k] = y + ny * dl + oy - w / 2 * Math.abs(sr) * SA; ax[k] = w / 2 * cr * nx; ay[k] = w / 2 * (cr * ny - sr * SA); rh[k] = rho; mm[k] = m;
   }
@@ -521,8 +521,8 @@ function RibbonCore() {
     const m = mm[k], M = m < 30 ? MAT.LEAD : m < 37 ? MAT.SPL : front ? MAT.A : MAT.B;
     const dif = Math.max(0, nx * L1[0] + ny * L1[1] + nz * L1[2]) * .66 + Math.max(0, nx * L2[0] + ny * L2[1] + nz * L2[2]) * .6;
     const sp = (Math.pow(Math.max(0, nx * H1[0] + ny * H1[1] + nz * H1[2]), M[4]) + .3 * Math.pow(Math.max(0, nx * H2[0] + ny * H2[1] + nz * H2[2]), M[4])) * M[3] * O.gloss
-      + .3 * Math.pow(Math.max(0, nx * L3[0] + ny * L3[1]), 7) * (1 - nz * nz);   // standing tape: a soft vertical gleam, like on a cylinder
-    const g = (.3 + dif) * (1 + .035 * noise(-m / 5.3 + strip * 9));
+      + .12 * Math.pow(Math.max(0, nx * L3[0] + ny * L3[1]), 7) * (1 - nz * nz);   // standing tape: a soft vertical gleam, like on a cylinder
+    const g = (.3 + dif + .38 * (1 - nz * nz)) * (1 + .035 * noise(-m / 5.3 + strip * 9));   // a tape on its edge still shows its face to us: keep it brown, not black
     const q = v => Math.max(0, Math.min(255, v * 255)) | 0;
     return `rgb(${q(M[0] * g + sp)},${q(M[1] * g + sp * .86)},${q(M[2] * g + sp * .7)})`;
   }
@@ -551,7 +551,7 @@ function RibbonCore() {
       const r = R0[i] / HP;
       if (r > .35) {                                         // the thin top edge of standing tape catches the light
         const sg = ay[i] < 0 ? 1 : -1;
-        c.strokeStyle = `rgba(255,226,190,${(.55 * r).toFixed(2)})`; c.lineWidth = .7; c.beginPath();
+        c.strokeStyle = `rgba(255,206,160,${(.18 * r).toFixed(2)})`; c.lineWidth = .6; c.beginPath();
         c.moveTo(cx[i] + ax[i] * sg, cy[i] + ay[i] * sg); c.lineTo(cx[k] + ax[k] * sg + tx, cy[k] + ay[k] * sg + ty); c.stroke();
       }
     }
@@ -611,6 +611,15 @@ const TP = (() => {
   const img = new Image(), plate = new Image(); let ready = 0, cap = null;
   const loaded = () => { if (++ready === 2) { makeCap(); window.dispatchEvent(new Event("resize")); } };
   img.onload = loaded; plate.onload = loaded; img.src = "intro/tape4.webp"; plate.src = "intro/tape4_plate.webp";   // plate = the same photo with the tape taken off
+  // the two reels, pre-turned: 20 frames over a third of a turn (three equal windows, so that is a full cycle)
+  const RM = {"L": {"x": 0, "y": 0, "w": 772, "h": 292, "fw": 386, "fh": 146, "n": 20, "cols": 5}, "R": {"x": 752, "y": 24, "w": 592, "h": 268, "fw": 296, "fh": 134, "n": 20, "cols": 5}}, RI = { L: new Image(), R: new Image() }; RI.L.src = "intro/reelL.webp"; RI.R.src = "intro/reelR.webp"; let spin = 0;
+  function reel(c, k, ang) {
+    const im = RI[k], m = RM[k]; if (!im.complete || !im.naturalWidth) return;
+    const P = 2 * Math.PI / 3, f = (((ang % P) + P) % P) / P * m.n, f0 = Math.floor(f) % m.n, f1 = (f0 + 1) % m.n, fr = f - Math.floor(f);
+    const sx = i => (i % m.cols) * m.fw, sy = i => Math.floor(i / m.cols) * m.fh;
+    c.drawImage(im, sx(f0), sy(f0), m.fw, m.fh, m.x, m.y, m.w, m.h);
+    if (fr > .02) { c.globalAlpha = fr; c.drawImage(im, sx(f1), sy(f1), m.fw, m.fh, m.x, m.y, m.w, m.h); c.globalAlpha = 1; }
+  }
   // upper and lower edge of the tape in the photo (photo px)
   const TOP = [[165, 348], [250, 357], [300, 362], [350, 368], [400, 374], [450, 378], [500, 381], [600, 382], [700, 384], [800, 386], [900, 386], [1000, 387], [1050, 386], [1100, 381], [1125, 378]];
   const BOT = [[165, 393], [250, 402], [300, 407], [350, 411], [400, 418], [450, 422], [500, 425], [550, 427], [600, 428], [700, 427], [800, 427], [900, 427], [1000, 428], [1050, 427], [1100, 424], [1125, 421]];
@@ -618,19 +627,19 @@ const TP = (() => {
   const mid = x => (edge(TOP, x) + edge(BOT, x)) / 2;
   // the tape runs in front of the heads and the capstan post, and ends behind the hub of the pinch roller
   const XA = 290, XB = 1120, LEAD = 80, SPL = 10, XS = 352, XEND = XB + LEAD + SPL + 8;   // XS: at rest the front end already lies a little past the first roller
-  const HUB = [1151, 397, 34, 50], CAP = { x: 1160, y: 397, r: 31, k: .65 }, TW = 42, SX = 1262;
+  const HUB = [1151, 397, 34, 50], CAP = { x: 1160, y: 397, r: 31, k: .65 }, TW = 42, SX = 1226;
   const sm = t => t * t * (3 - 2 * t), seg = (p, a, b) => Math.max(0, Math.min(1, (p - a) / (b - a)));
   const threadOf = p => sm(seg(p, .06, .4));
   const frame = (W, H) => { const mob = W / H < .85; return { mob, base: mob ? W / 656 : Math.max(W / IW, H / IH), ay: mob ? .62 : .5 }; };
   const tipOf = th => XS + th * (XEND - XS);
   function camera(p, mob) {
-    const z0 = mob ? 2.2 : 1.8, at = th => {      // opens on the first roller and the resting end of the tape, then follows the front end
-      const x = tipOf(th), fx = Math.max(mob ? 330 : 430, Math.min(mob ? 1100 : 1060, x)), f = [fx, mid(Math.min(fx, XB)) - 4, z0 - .1 * th];
-      const e = sm(Math.max(0, Math.min(1, (x - XS) / 200))), o = [mob ? 330 : 430, 372, mob ? 1.85 : 1.6];
+    const z0 = mob ? 1.35 : 1.1, at = th => {      // opens wide on the machine (both reels and the whole tape path), then drifts with the front end
+      const x = tipOf(th), fx = Math.max(mob ? 330 : 600, Math.min(mob ? 1100 : 744, x)), f = [fx, mob ? mid(Math.min(fx, XB)) - 4 : 360, z0];
+      const e = sm(Math.max(0, Math.min(1, (x - XS) / 200))), o = [mob ? 330 : 600, mob ? 372 : 360, mob ? 1.35 : 1.06];
       return [o[0] + (f[0] - o[0]) * e, o[1] + (f[1] - o[1]) * e, o[2] + (f[2] - o[2]) * e]; };
     if (p <= .4) return at(threadOf(p));
     const F = mob ? [1000, 376] : [672, 376];
-    const K = [[.4, ...at(1)], [.46, mob ? 1090 : 1040, 398, z0], [.52, mob ? 1090 : 1040, 398, z0], [.63, mob ? 960 : 800, 392, mob ? 1.5 : 1.35], [.8, F[0], F[1], 1], [1, F[0], F[1], 1]];
+    const K = [[.4, ...at(1)], [.46, mob ? 1090 : 744, mob ? 398 : 370, z0], [.52, mob ? 1090 : 744, mob ? 398 : 370, z0], [.63, mob ? 960 : 700, 380, mob ? 1.3 : 1.05], [.8, F[0], F[1], 1], [1, F[0], F[1], 1]];
     let i = 1; while (i < K.length - 1 && K[i][0] < p) i++;
     const a = K[i - 1], b = K[i], t = sm(seg(p, a[0], b[0]));
     return [a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t, a[3] * Math.pow(b[3] / a[3], t)];
@@ -651,7 +660,101 @@ const TP = (() => {
   }
   const grain = (() => { const g = document.createElement("canvas"); g.width = g.height = 160; const x = g.getContext("2d"), d = x.createImageData(160, 160);
     for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255 | 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } x.putImageData(d, 0, 0); return g; })();
-  const RBS = RibbonCore();
+  /* ---- the strand off the pinch roller, as a real piece of tape in the photo's own space.
+     Seen from ~25 degrees above: screen x = X, screen y = D * CE + Z * SE (D: down, Z: towards the camera).
+     It leaves the roller, sags onto the top of the lever block, folds over its front, crosses the deck plate,
+     drops over the plate's edge and hangs down the cabinet, turning onto its edge as it goes - which is how it
+     becomes the thin line that carries on down the page. */
+  const CE = .906, SE = .423, V3 = [0, -SE, CE];
+  const n3 = v => { const l = Math.hypot(v[0], v[1], v[2]) || 1; return [v[0] / l, v[1] / l, v[2] / l]; };
+  const LK = n3([-.38, -.88, .28]), LF = n3([.55, -.2, .8]), HK = n3([LK[0] + V3[0], LK[1] + V3[1], LK[2] + V3[2]]);
+  const hsh = i => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return (x - Math.floor(x)) * 2 - 1; };
+  const vn = u => { const i = Math.floor(u), f = u - i, w = f * f * (3 - 2 * f); return hsh(i) * (1 - w) + hsh(i + 1) * w; };
+  const ST = 2, LEADL = 70, SPLL = 8;
+  let HP = null;
+  function buildStrand(Xc, yEnd, sway, tens) {
+    const P = [[1150, 441.5, 0]], M = {}, mark = k => M[k] = P.length - 1;
+    const lin = (b, step = 3) => { const a = P[P.length - 1], n = Math.max(1, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1], b[2] - a[2]) / step)); for (let k = 1; k <= n; k++) P.push([0, 1, 2].map(i => a[i] + (b[i] - a[i]) * k / n)); };
+    const cub = (b, c2, d, n = 40) => { const a = P[P.length - 1]; for (let k = 1; k <= n; k++) { const t = k / n, u = 1 - t; P.push([0, 1, 2].map(i => u * u * u * a[i] + 3 * u * u * t * b[i] + 3 * u * t * t * c2[i] + t * t * t * d[i])); } };
+    const sg = 1 - .6 * Math.max(0, Math.min(1, tens));             // pulled, it sags less
+    lin([1192, 441.5, 0]); mark("a");                                 // out of the roller, face to the camera
+    cub([1214, 441.5 + 4 * sg, 0], [1221, 457 + 4 * sg, 66], [1221, 464, 124]); mark("b");   // swings towards us and lies down on the block
+    lin([1223, 464, 170]);
+    cub([1223, 464, 174.5], [1224, 466.5, 177], [1224, 471, 177], 12);   // over the block's front edge
+    lin([1224, 522, 177]);
+    cub([1224, 526.5, 177], [1224.5, 529, 179.5], [1225, 529, 184], 12); // onto the deck plate
+    lin([1226, 529, 268]);
+    cub([1226, 529, 272.5], [1226, 532.5, 275], [1226, 537, 275], 12);   // over the plate's edge
+    lin([1226, 600, 275]); mark("t0"); lin([1226, 690, 275]); mark("t1");   // turning onto its edge on the way down
+    const Dph = (752 - 275 * SE) / CE, Dend = (yEnd - 275 * SE) / CE;
+    if (Math.abs(Xc - 1226) < 1 || Dend < Dph + 170) lin([1226, Math.max(700, Dend), 275], 6);
+    else { lin([1226, Dph, 275], 6); cub([1226, Dph + 70, 275], [Xc, Dph + 70, 275], [Xc, Dph + 140, 275]); lin([Xc, Math.max(Dph + 150, Dend), 275], 6); }
+    // even samples along the tape
+    const cum = [0]; for (let k = 1; k < P.length; k++) cum.push(cum[k - 1] + Math.hypot(P[k][0] - P[k - 1][0], P[k][1] - P[k - 1][1], P[k][2] - P[k - 1][2]));
+    const L = cum[cum.length - 1], n = Math.floor(L / ST) + 1, at = k => cum[M[k]];
+    const x = new Float32Array(n), d = new Float32Array(n), z = new Float32Array(n), B = new Float32Array(n * 3), T = new Float32Array(n * 3);
+    for (let i = 0, j = 0; i < n; i++) { const sv = i * ST; while (j < P.length - 2 && cum[j + 1] < sv) j++; const f = (sv - cum[j]) / Math.max(1e-6, cum[j + 1] - cum[j]);
+      x[i] = P[j][0] + (P[j + 1][0] - P[j][0]) * f; d[i] = P[j][1] + (P[j + 1][1] - P[j][1]) * f; z[i] = P[j][2] + (P[j + 1][2] - P[j][2]) * f; }
+    for (let i = 0; i < n; i++) {     // hanging below the deck it may swing a little
+      const k = Math.max(0, Math.min(1, (d[i] - 560) / 240)); x[i] += sway * k * k; }
+    const a = at("a"), b = at("b"), t0 = at("t0"), t1 = at("t1");
+    for (let i = 0; i < n; i++) {
+      const i0 = Math.max(0, i - 1), i1 = Math.min(n - 1, i + 1), t = n3([x[i1] - x[i0], d[i1] - d[i0], z[i1] - z[i0]]), sv = i * ST;
+      let w;   // which way the tape's width points: up/down off the roller, sideways while lying and hanging, towards us once on its edge
+      if (sv <= a) w = [0, 1, 0];
+      else if (sv <= b) { const e = sm((sv - a) / (b - a)); w = [e, 1 - e, 0]; }
+      else if (sv <= t0) w = [1, 0, 0];
+      else { const e = sm(Math.min(1, (sv - t0) / (t1 - t0))) * Math.PI / 2; w = [Math.cos(e), 0, Math.sin(e)]; }
+      const dt_ = w[0] * t[0] + w[1] * t[1] + w[2] * t[2]; w = n3([w[0] - dt_ * t[0], w[1] - dt_ * t[1], w[2] - dt_ * t[2]]);
+      T.set(t, i * 3); B.set(w, i * 3);
+    }
+    HP = { n, x, d, z, T, B }; sLen = L;
+  }
+  function drawStrand(c, len, slide, s, D) {
+    const H = HP; if (!H || len < 1) return;
+    const iT = Math.min(H.n - 1, len / ST), full = Math.floor(iT), fr = iT - full, last = full < H.n - 1 && fr > .01 ? full + 1 : full;
+    const TH = Math.max(.7, .6 / s), hw0 = TW / 2;
+    const ptx = [], pty = [], hx = [], hy = [], eg = [];
+    for (let i = 0; i <= last; i++) {
+      const j = i === full + 1 ? full : i, f = i === full + 1 ? fr : 0, q = k => (k + (Math.min(H.n - 1, k + 1) - k) * f);
+      const lerp = (A, k) => A[j] + (A[Math.min(H.n - 1, j + 1)] - A[j]) * f;
+      const X = lerp(H.x, j), Dd = lerp(H.d, j), Z = lerp(H.z, j), b = [H.B[j * 3], H.B[j * 3 + 1], H.B[j * 3 + 2]];
+      ptx.push(X); pty.push(Dd * CE + Z * SE);
+      hx.push(b[0] * hw0); hy.push((b[1] * CE + b[2] * SE) * hw0);
+    }
+    const m = ptx.length; if (m < 2) return;
+    for (let i = 0; i < m; i++) {       // never thinner than the tape itself: seen on its edge it is still a line
+      const a = Math.max(0, i - 1), b = Math.min(m - 1, i + 1); let tx = ptx[b] - ptx[a], ty = pty[b] - pty[a]; const l = Math.hypot(tx, ty) || 1; tx /= l; ty /= l;
+      const nx = -ty, ny = tx, cp = hx[i] * nx + hy[i] * ny, want = Math.max(TH, Math.abs(cp)) * (cp < 0 ? -1 : 1);
+      hx[i] += nx * (want - cp); hy[i] += ny * (want - cp); eg.push(1 - Math.min(1, Math.abs(cp) / hw0));
+    }
+    // shadow: tight where it touches the block, the plate and the cabinet
+    const outline = () => { c.beginPath(); for (let i = 0; i < m; i++) i ? c.lineTo(ptx[i] + hx[i], pty[i] + hy[i]) : c.moveTo(ptx[i] + hx[i], pty[i] + hy[i]);
+      for (let i = m - 1; i >= 0; i--) c.lineTo(ptx[i] - hx[i], pty[i] - hy[i]); c.closePath(); };
+    c.save(); c.fillStyle = "#0b0705";
+    c.shadowColor = "rgba(6,3,1,.5)"; c.shadowBlur = 14 * s * D; c.shadowOffsetX = 3 * s * D; c.shadowOffsetY = 4 * s * D; outline(); c.fill();     // soft: the darkening around it
+    c.shadowColor = "rgba(6,3,1,.75)"; c.shadowBlur = 3 * s * D; c.shadowOffsetX = 1.6 * s * D; c.shadowOffsetY = 2.2 * s * D; outline(); c.fill();  // tight: where it touches
+    c.restore();
+    // the tape: three strips across, each lit from its own (slightly cupped) normal
+    const q = v => Math.max(0, Math.min(255, v * 255)) | 0, NS = 5, F = Array.from({ length: NS + 1 }, (_, k) => -1 + 2 * k / NS), ov = .5 / s;
+    for (let i = 0; i < m - 1; i++) {
+      const j = Math.min(H.n - 1, i), t = [H.T[j * 3], H.T[j * 3 + 1], H.T[j * 3 + 2]], b = [H.B[j * 3], H.B[j * 3 + 1], H.B[j * 3 + 2]];
+      let N = n3([t[1] * b[2] - t[2] * b[1], t[2] * b[0] - t[0] * b[2], t[0] * b[1] - t[1] * b[0]]); let back = false; if (N[0] * V3[0] + N[1] * V3[1] + N[2] * V3[2] < 0) { N = [-N[0], -N[1], -N[2]]; back = true; }   // the other side shows where it twists: glossy backing
+      const mat = len - i * ST + slide, A = mat < LEADL ? [.7, .64, .5, .1, 10] : mat < LEADL + SPLL ? [.66, .67, .69, .7, 40] : back ? [.36, .15, .07, 1.1, 40] : [.5, .2, .085, .75, 22];
+      const tex = 1 + .07 * vn(mat / 9) + .04 * vn(mat / 2.6 + 11);
+      for (let k = 0; k < NS; k++) {
+        const cu = (k - (NS - 1) / 2) * .11, Nk = n3([N[0] + b[0] * cu, N[1] + b[1] * cu, N[2] + b[2] * cu]);
+        const dif = .17 + .95 * Math.max(0, Nk[0] * LK[0] + Nk[1] * LK[1] + Nk[2] * LK[2]) + .22 * Math.max(0, Nk[0] * LF[0] + Nk[1] * LF[1] + Nk[2] * LF[2]);
+        const hk = Math.max(0, Nk[0] * HK[0] + Nk[1] * HK[1] + Nk[2] * HK[2]), sp = A[3] * (Math.pow(hk, A[4]) + .12 * Math.pow(hk, 4)) + .16 * eg[i] * eg[i];
+        const g = dif * tex, col = `rgb(${q(A[0] * g + sp)},${q(A[1] * g + sp * .74)},${q(A[2] * g + sp * .5)})`;
+        // each piece overlaps the next a little along and across, so no seams show between them
+        const f0 = F[k] - (k ? .03 : 0), f1 = F[k + 1] + (k < NS - 1 ? .03 : 0), ex = (ptx[i + 1] - ptx[i]), ey = (pty[i + 1] - pty[i]), el = Math.hypot(ex, ey) || 1, ux = ex / el * ov, uy = ey / el * ov, e2 = i < m - 2 ? 1 : 0;
+        c.beginPath(); c.moveTo(ptx[i] + hx[i] * f0, pty[i] + hy[i] * f0); c.lineTo(ptx[i] + hx[i] * f1, pty[i] + hy[i] * f1);
+        c.lineTo(ptx[i + 1] + hx[i + 1] * f1 + ux * e2, pty[i + 1] + hy[i + 1] * f1 + uy * e2); c.lineTo(ptx[i + 1] + hx[i + 1] * f0 + ux * e2, pty[i + 1] + hy[i + 1] * f0 + uy * e2); c.closePath();
+        c.fillStyle = col; c.fill();
+      }
+    }
+  }
   let playing = false, tPrev = 0, capA = 0, played = 0, sKey = "", sLen = 0, sBase = 0;
   // weight: nothing follows the scroll rigidly. The front end gathers speed and coasts to a stop, its free end bobs, the hanging strand swings and settles
   const tipS = Spring(9, 1, XS), bobS = Spring(13, .22), lenS = Spring(6.5, 1), stS = Spring(10, .3), swS = Spring(5.5, .16);
@@ -671,9 +774,10 @@ const TP = (() => {
     const tipX = tipS.step(tipT, dt), bob = bobS.step(-Math.min(1, Math.abs(tipS.v) / 350), dt);
     const threadBusy = Math.abs(tipT - tipX) > .3 || Math.abs(tipS.v) > 2 || Math.abs(bob) > .01 || Math.abs(bobS.v) > .05;
     const power = sm(seg(p, .47, .56)), run = seg(p, .52, .6), back = seg(p, .63, .8);
-    playing = run > 0; if (playing) { capA += dt * 5.2 * run; played += dt * 70 * run; }
+    playing = run > 0; if (playing) { capA += dt * 5.2 * run; played += dt * 70 * run; spin += dt * 2.3 * run; }
     c.setTransform(s * D, 0, 0, s * D, tx * D, ty * D);
     c.drawImage(plate, 0, 0, IW, IH);
+    reel(c, "L", (tipX - XS) / 320 + spin); reel(c, "R", spin);   // the supply reel turns as the tape is pulled off it; both turn while it plays
     // the tape that has been pulled through so far: the real tape from the photo, with a leader at its front end
     const SL = 5, tints = [[0, LEAD, "#e2d2ae", "rgb(124,124,124)", "rgba(236,218,178,.26)"], [LEAD, LEAD + SPL, "#cfcdc6", "rgb(110,110,110)", "rgba(222,220,214,.3)"]];
     // recolour the photo's own tape: its shading and highlights stay, only hue and brightness change
@@ -708,24 +812,18 @@ const TP = (() => {
       if (mob && back > 0) { const g = c.createLinearGradient(0, 0, 0, H * .55); g.addColorStop(0, `rgba(18,12,8,${.9 * back})`); g.addColorStop(1, "rgba(18,12,8,0)"); c.fillStyle = g; c.fillRect(0, 0, W, H * .55); }
       const v = c.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .35, W / 2, H / 2, Math.max(W, H) * .75); v.addColorStop(0, "rgba(18,12,8,0)"); v.addColorStop(1, "rgba(18,12,8,.55)"); c.fillStyle = v; c.fillRect(0, 0, W, H); }
     c.setTransform(s * D, 0, 0, s * D, tx * D, ty * D);
-    // the strand that comes off the pinch roller and carries on down the page; it narrows to the width of the tape below
+    // the strand that comes off the pinch roller, falls over the deck and carries on down the page
     const sl = seg(p, .68, .93); let strandBusy = false;
     if (sl > 0 || lenS.x > 1) {
       const X = (strandX(W, H) - tx) / s, yb = (H - ty) / s + 4;
+      if (!HP) buildStrand(X, yb + 110, 0, 0);
       const Lt = sLen * sl; if (!dt || Math.abs(Lt - lenS.x) > 1500) { lenS.x = Lt; lenS.v = 0; }
-      const len = Math.max(0, lenS.step(Lt, dt)), tens = stS.step(Math.min(1, Math.abs(lenS.v) / 900), dt), sway = Math.round(swS.step(Math.max(-1, Math.min(1, lenS.v / 1100)) * 8, dt) * 5) / 5;
-      strandBusy = Math.abs(Lt - len) > .3 || Math.abs(lenS.v) > 2 || Math.abs(tens) > .006 || Math.abs(stS.v) > .03 || Math.abs(sway) > .2 || Math.abs(swS.v) > .3;
-      const key = [W, H, X.toFixed(1), yb.toFixed(1), sway].join();
-      if (key !== sKey) { sKey = key; const pts = [[1150, 399]];
-        const cb = (x1, y1, x2, y2, x, y) => { const [x0, y0] = pts[pts.length - 1]; for (let k = 1; k <= 48; k++) { const t = k / 48, u = 1 - t; pts.push([u * u * u * x0 + 3 * u * u * t * x1 + 3 * u * t * t * x2 + t * t * t * x, u * u * u * y0 + 3 * u * u * t * y1 + 3 * u * t * t * y2 + t * t * t * y]); } };
-        cb(1226, 396, SX, 414, SX, 492); const yj = Math.min(yb - 30, 640); cb(SX, 492 + (yj - 492) * .5, X, 492 + (yj - 492) * .5, X, yj); for (let y = yj + 5; y < yb + 110; y += 5) pts.push([X, y]);
-        let Lg = 0; const Ls = [0]; for (let k = 1; k < pts.length; k++) { Lg += Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]); Ls.push(Lg); }
-        const wEnd = (mob ? 6.5 : 9) / s / TW; sLen = Lg;
-        // it is held at the roller and hangs from there: the further down, the more it swings
-        RBS.build(pts.map((q, k) => { const f = Ls[k] / Lg, u = Math.min(1, f / .55), e = sm(u); return [q[0] + sway * sm(Math.max(0, Math.min(1, (f - .1) / .5))), q[1], 0, 1 + (wEnd - 1) * e]; }), TW, { strips: 7, shBlur: 12 * s * D, shX: 5 * s * D, shY: 8 * s * D, gloss: .6, wander: 0 }); }
+      const len = Math.max(0, lenS.step(Lt, dt)), tens = stS.step(Math.min(1, Math.abs(lenS.v) / 900), dt), sway = swS.step(Math.max(-1, Math.min(1, lenS.v / 1100)) * 7, dt);
+      strandBusy = Math.abs(Lt - len) > .3 || Math.abs(lenS.v) > 2 || Math.abs(tens) > .006 || Math.abs(stS.v) > .03 || Math.abs(sway) > .1 || Math.abs(swS.v) > .3;
+      buildStrand(X, yb + 110, sway, tens);
       if (sl < 1) sBase = played;
-      c.save(); c.beginPath(); c.rect(-IW, -IH, IW * 3, IH * 6); c.ellipse(HUB[0], HUB[1], HUB[2], HUB[3], 0, 0, 7); c.clip("evenodd");   // the strand comes out from behind the hub
-      RBS.draw(c, 0, RBS.n, len, now / 1000, tens, (played - sBase) * 2.2); c.restore();
+      c.save(); c.beginPath(); c.rect(-IW, -IH, IW * 3, IH * 6); c.ellipse(HUB[0], HUB[1], HUB[2], HUB[3], 0, 0, 7); c.clip("evenodd");   // it comes out from behind the hub
+      drawStrand(c, len, (played - sBase) * 2.2, s, D); c.restore();
     } else { lenS.x = 0; lenS.v = 0; }
     c.setTransform(D, 0, 0, D, 0, 0);
     c.globalAlpha = .05; c.globalCompositeOperation = "overlay"; c.fillStyle = c.createPattern(grain, "repeat"); c.save(); c.translate((now * .37) % 160, (now * .21) % 160); c.fillRect(-160, -160, W + 320, H + 320); c.restore();
@@ -993,15 +1091,23 @@ function buildSpine() { if (!MO || spineQ) return; spineQ = true; requestAnimati
 function buildSpineNow() {
   const flow = $("flow"), fr = flow.getBoundingClientRect(), sp = $("spine"), mob = innerWidth < 640;
   const pad = parseFloat(getComputedStyle($("ba")).paddingLeft) || 16, sx = mob ? 6 : Math.max(10, pad * .42), R = mob ? 15 : 19;
-  const X0 = TP.strandX(innerWidth, innerHeight) - fr.left, pts = [[X0, 0, 0]]; let first = true;
+  const X0 = TP.strandX(innerWidth, innerHeight) - fr.left, pts = [[X0, 0, 1], [X0, 14, 1]]; let first = true;
   const lineTo = (x, y) => { const [x0, y0] = pts[pts.length - 1], n = Math.max(1, Math.ceil(Math.hypot(x - x0, y - y0) / 6)); for (let k = 1; k <= n; k++) pts.push([x0 + (x - x0) * k / n, y0 + (y - y0) * k / n, 0]); };
   const curveTo = (x1, y1, x2, y2, x, y) => { const [x0, y0] = pts[pts.length - 1]; for (let k = 1; k <= 64; k++) { const t = k / 64, u = 1 - t; pts.push([u * u * u * x0 + 3 * u * u * t * x1 + 3 * u * t * t * x2 + t * t * t * x, u * u * u * y0 + 3 * u * u * t * y1 + 3 * u * t * t * y2 + t * t * t * y, 0]); } };
+  const ink = no => {   // the digits' own ink (not the line box), so every loop sits evenly round its number
+    const cs = getComputedStyle(no), cv = ink.c || (ink.c = document.createElement("canvas").getContext("2d"));
+    cv.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; const m = cv.measureText(no.textContent.trim());
+    let bl = no.querySelector("i.bl"); if (!bl) { bl = document.createElement("i"); bl.className = "bl"; bl.style.cssText = "display:inline-block;width:0;height:0;vertical-align:baseline"; no.appendChild(bl); }
+    const r = no.getBoundingClientRect(), base = bl.getBoundingClientRect().top, x0 = r.left + (parseFloat(cs.paddingLeft) || 0);
+    return { cx: x0 + (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2, cy: base - (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 2, w: m.actualBoundingBoxRight + m.actualBoundingBoxLeft, h: m.actualBoundingBoxAscent + m.actualBoundingBoxDescent };
+  };
   flow.querySelectorAll(".head .no").forEach(no => {
     if (!no.offsetParent) return;
-    const r = no.getBoundingClientRect(), ax = r.left - fr.left + r.width / 2, ay = r.top - fr.top + r.height / 2 - 2;
-    if (first) { first = false; curveTo(X0, ay * .75, ax - R * 4, ay - R, ax, ay - R); } else { lineTo(sx, ay - 90); curveTo(sx, ay - 40, ax - R * 1.6, ay - R, ax, ay - R); }
-    for (let k = 1; k <= 108; k++) { const a = (-90 + k * 5) * Math.PI / 180, r = R + 2.6 * k / 72; pts.push([ax + r * Math.cos(a), ay + r * Math.sin(a), 1]); }   // one and a half turns around the number
-    curveTo(ax - R * 1.6, ay + R + 3.9, sx, ay + R + 24, sx, ay + R + 104);
+    const k = ink(no), ax = k.cx - fr.left, ay = k.cy - fr.top, Rl = Math.max(k.w, k.h) / 2 + (mob ? 7 : 9);
+    // down the left, once round the number (one turn, even gap all round), on down again
+    if (first) { first = false; curveTo(X0, ay * .55, ax - Rl, ay - Rl * 5, ax - Rl, ay); }   // the strand from the machine crosses well above the first number else { lineTo(sx, ay - 90); curveTo(sx, ay - 40, ax - Rl, ay - Rl * 1.9, ax - Rl, ay); }
+    for (let j = 1; j <= 72; j++) { const a = Math.PI - j * 5 * Math.PI / 180, rr = Rl + 2.4 * j / 72; pts.push([ax + rr * Math.cos(a), ay + rr * Math.sin(a), 1]); }
+    curveTo(ax - Rl - 2.4, ay + Rl * 1.2, sx, ay + Rl + 18, sx, ay + Rl + 96);
   });
   const b = $("send").getBoundingClientRect(), ex = b.left - fr.left - 14, ey = b.top - fr.top + b.height / 2;
   lineTo(sx, ey - 80); curveTo(sx, ey - 10, ex - 60, ey, ex, ey);
